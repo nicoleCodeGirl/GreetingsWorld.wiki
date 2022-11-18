@@ -11,3 +11,5 @@ Here is a screenshot of the home page:
 <img width="1196" alt="Screen Shot 2022-11-18 at 3 48 44 PM" src="https://user-images.githubusercontent.com/106888012/202821620-abfa7c23-346c-42c2-8e3e-ad192dc433ff.png">
 
 Once I finish editing this project i have about 3 or 4 other projects I will upload onto gitHub as well. 
+
+After you log in, on my Greetings World site, you can create your custom card. 
